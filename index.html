@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <title>Valentine?</title>
+
+  <!-- bubbly font -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&display=swap" rel="stylesheet">
+
   <style>
     body {
       height: 100vh;
@@ -10,8 +14,8 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      background: #ffe6eb;
-      font-family: Arial, sans-serif;
+      background: #ffd6e5; /* baby pink */
+      font-family: 'Baloo 2', cursive;
     }
 
     .container {
@@ -19,25 +23,29 @@
     }
 
     h1 {
-      color: #d6336c;
+      color: #c9184a; /* red text */
+      font-size: 42px;
+      margin-bottom: 30px;
     }
 
     button {
-      padding: 12px 24px;
-      font-size: 18px;
+      padding: 14px 30px;
+      font-size: 20px;
       margin: 10px;
       border: none;
-      border-radius: 8px;
+      border-radius: 999px;
       cursor: pointer;
+      font-family: 'Baloo 2', cursive;
+      color: #c9184a; /* red letters */
+      background-color: #ff8fab; /* darker light pink */
+      transition: transform 0.2s;
     }
 
-    #yes {
-      background-color: #ff5c8a;
-      color: white;
+    button:hover {
+      transform: scale(1.05);
     }
 
     #no {
-      background-color: #adb5bd;
       position: absolute;
     }
   </style>
@@ -45,7 +53,7 @@
 <body>
 
   <div class="container">
-    <h1>Will you be my Valentine? 💘</h1>
+    <h1>Will you be my Valentine? 💕</h1>
     <button id="yes" onclick="yesClicked()">Yes</button>
     <button id="no">No</button>
   </div>
@@ -68,12 +76,13 @@
           display: flex;
           justify-content: center;
           align-items: center;
-          background: #ffe6eb;
-          font-size: 32px;
-          color: #d6336c;
+          background: #ffd6e5;
+          font-family: 'Baloo 2', cursive;
+          font-size: 40px;
+          color: #c9184a;
           text-align: center;
         ">
-          💖 YAY!!! I love you 💖
+          omg kaaya ilysm!!!! 💖💖💖
         </div>
       `;
     }
